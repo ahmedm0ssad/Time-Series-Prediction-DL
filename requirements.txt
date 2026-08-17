@@ -1,0 +1,5 @@
+tensorflow>=2.0
+keras-tcn
+numpy
+matplotlib
+scikit-learn
